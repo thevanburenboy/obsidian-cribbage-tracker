@@ -15,7 +15,7 @@
 	"devDependencies": {
 		"@eslint/js": "^10.0.1",
 		"@types/node": "^26.6.5",
-		"@types/sql.js": "^1.4.11",
+		"@types/sql.js": "^1.16.1",
 		"esbuild": "0.28.2",
 		"eslint": "^10.12.0",
 		"eslint-plugin-obsidianmd": "^0.6.0",
@@ -26,6 +26,6 @@
 		"typescript-eslint": "^8.71.1"
 	},
 	"dependencies": {
-		"sql.js": "^1.14.2"
+		"sql.js": "^1.17.0"
 	}
 }
